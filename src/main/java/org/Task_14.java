@@ -1,6 +1,6 @@
 package org;
 
-public class Main {
+public class Task_14 {
 
     public static void main(String[] args) {
 
@@ -39,8 +39,7 @@ public class Main {
         // Задача 4. Определить, является ли год високосным
         int year = 2024;
 
-        if (year % 400 == 0 ||
-                (year % 4 == 0 && year % 100 != 0)) {
+        if (year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)) {
             System.out.println(year + " — високосный год");
         } else {
             System.out.println(year + " — невисокосный год");
