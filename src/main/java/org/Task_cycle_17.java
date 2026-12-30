@@ -1,6 +1,6 @@
 package org;
 
-public class Task_17 {
+public class Task_cycle_17 {
     public static void main(String[] args) {
         // Найти первое число от 10, которое делится на 7, пропуская чётные.
 
