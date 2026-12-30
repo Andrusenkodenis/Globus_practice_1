@@ -1,7 +1,4 @@
-package org;
-
-import Car_bmv.Car;
-import Car_bmv.Truck;
+package Car_bmv;
 
 public class Main {
 
@@ -12,14 +9,25 @@ public class Main {
         Truck truck = new Truck("Volvo", 15);
 
         // Работа с автомобилем
+        System.out.println("=== АВТОМОБИЛЬ ===");
+
         car.accelerate(60);
-        car.showCarInfo();
+        car.showInfo();
 
         System.out.println("---------");
 
         // Работа с грузовиком
+        System.out.println("=== ГРУЗОВИК ===");
+
         truck.accelerate(40);
         truck.brake(10);
-        truck.showTruckInfo();
+        truck.loadCargo(5);
+
+        truck.showInfo();
+
+        System.out.println("---------");
+
+        truck.unloadCargo();
+        truck.showInfo();
     }
 }

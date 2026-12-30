@@ -9,8 +9,8 @@ public class Car extends Vehicle {
         this.doors = doors;
     }
 
-    public void showCarInfo() {
-        showInfo();
+    @Override
+    public void showDetails() {
         System.out.println("Количество дверей: " + doors);
     }
 }

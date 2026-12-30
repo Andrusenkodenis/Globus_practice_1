@@ -1,6 +1,6 @@
 package Car_bmv;
 
-public class Vehicle {
+public abstract class Vehicle {
 
     // Инкапсуляция: поля закрыты от прямого доступа
     private String brand;
@@ -39,8 +39,12 @@ public class Vehicle {
         }
     }
 
+    public abstract void showDetails();
+
     public void showInfo() {
         System.out.println("Марка: " + brand);
         System.out.println("Скорость: " + speed);
+
+        showDetails();
     }
 }
